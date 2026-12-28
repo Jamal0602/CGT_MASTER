@@ -7,9 +7,14 @@ The CGT monorepo is a modular home for Cubiz Groups of Technology software, ligh
 - `apps/` — independently deployable Next.js apps: `hub`, `auth`, `billme`, `mpa`, and `space-hover`.
 - `packages/` — shared UI, Supabase client helpers, database types, and TypeScript/ESLint configuration.
 - `labs/` — lightweight firmware, CAD/prototyping documentation, and research templates. Keep large design/simulation assets outside Git.
+- `temp/` — temporary migration references and working files; do not store secrets or production data.
 - `docs/` — migration and operational documentation.
 
 Academic coursework (including Hover Alpha) and private research vaults do not belong in this repository. Space Hover is limited to a public-facing overview and future-safe structure; keep sensitive research elsewhere.
+
+The initial hub and auth work is limited to the application launcher and invite-only administrator sign-in. Course, lab, AI, and management applications remain planned until they are explicitly scoped and connected to their required services.
+
+Administrator sign-in requires Supabase public environment variables and a provisioned account with `app_metadata.role` set to `admin`. Do not use editable user metadata for authorization. The management workspace is not yet implemented.
 
 ## Requirements and setup
 
