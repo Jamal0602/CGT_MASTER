@@ -1,0 +1,12 @@
+{
+  "board": "replace-with-board-model",
+  "revision": "replace-with-revision",
+  "pins": [
+    {
+      "signal": "example-input",
+      "gpio": "replace-with-gpio",
+      "direction": "input",
+      "notes": "Document voltage and interface constraints before wiring."
+    }
+  ]
+}

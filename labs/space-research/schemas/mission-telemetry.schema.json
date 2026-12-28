@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CGT Mission Telemetry Record",
+  "type": "object",
+  "required": ["missionId", "timestamp", "measurements"],
+  "properties": {
+    "missionId": { "type": "string" },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "measurements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "value", "unit"],
+        "properties": {
+          "name": { "type": "string" },
+          "value": { "type": "number" },
+          "unit": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

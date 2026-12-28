@@ -1,0 +1,8 @@
+{
+  "project": "replace-with-project-id",
+  "analysisType": "replace-with-analysis-type",
+  "units": "SI",
+  "parameters": {},
+  "boundaryConditions": [],
+  "externalModelReference": "add-approved-external-link"
+}

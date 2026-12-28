@@ -1,0 +1,47 @@
+# Environment and credentials
+.env*
+!.env.example
+!.env.*.example
+
+# Dependencies and build output
+node_modules/
+.next/
+.turbo/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Local tooling
+.vercel/
+.DS_Store
+*.log
+
+# Heavy CAD, PCB, FEA, CFD, and simulation assets: store externally
+*.step
+*.stp
+*.iges
+*.igs
+*.stl
+*.sldprt
+*.sldasm
+*.slddrw
+*.wbpj
+*.wbpz
+*.f3d
+*.f3z
+*.3mf
+*.gcode
+*.pcbdoc
+*.schdoc
+*.brd
+*.fem
+*.odb
+*.sim
+*.cdb
+*.cas
+*.dat
+*.vtk
+*.vtu
+*.msh
+*.unv

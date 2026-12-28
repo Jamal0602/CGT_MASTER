@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; --surface: #111827; --muted: #9ca3af; --accent: #60a5fa; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #080d18; color: #f3f4f6; font-family: Arial, Helvetica, sans-serif; line-height: 1.6; }
+a { color: inherit; }
+.page-shell { width: min(1120px, calc(100% - 2rem)); margin: 0 auto; padding: 3rem 0 5rem; }
+.hero { max-width: 760px; padding: 5rem 0; }
+.hero h1 { font-size: clamp(2.5rem, 7vw, 5rem); line-height: 1.05; margin: .5rem 0 1.5rem; }
+.hero p:not(.eyebrow) { color: var(--muted); font-size: 1.2rem; }
+.eyebrow { color: var(--accent); text-transform: uppercase; letter-spacing: .14em; font-size: .75rem; font-weight: 700; }
+h2 { font-size: 2rem; }
+.cgt-navbar, .cgt-footer { display: flex; justify-content: space-between; gap: 1rem; padding: 1.25rem max(1rem, calc((100% - 1120px) / 2)); background: #0c1322; }
+.cgt-navbar a, .cgt-link { text-decoration: none; }
+.cgt-sector-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+.cgt-card { border: 1px solid #273449; border-radius: 1rem; background: var(--surface); padding: 1.5rem; }
+.cgt-card p { color: var(--muted); }
+.cgt-button { border: 0; border-radius: .5rem; padding: .65rem 1rem; cursor: pointer; }
+.cgt-button-primary { color: #08111f; background: var(--accent); }
+.cgt-button-secondary { color: #f3f4f6; background: #29364a; }
+section { margin-bottom: 4rem; }
